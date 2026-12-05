@@ -57,17 +57,18 @@ Note: These credentials are for local demo purposes only. Change them before any
 ## Project Screenshots
 
 ### Home Page
-![Home Page](screenshots/Homepage.png)
+![Home Page](https://github.com/JahanzaibLatif45/MarketPro/blob/main/screenshots/Homepage.png?raw=true)
 
 ### All Products
-![All Products](screenshots/All%20Products.png)
+![All Products](https://github.com/JahanzaibLatif45/MarketPro/blob/main/screenshots/All%20Products.png?raw=true)
 
 ### Shopping Cart
-![Shopping Cart](screenshots/Shopping%20cart.png)
+![Shopping Cart](https://github.com/JahanzaibLatif45/MarketPro/blob/main/screenshots/Shopping%20cart.png?raw=true)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/Admin%20Dashboard.png)
+![Admin Dashboard](https://github.com/JahanzaibLatif45/MarketPro/blob/main/screenshots/Admin%20Dashboard.png?raw=true)
 
 ## Project Purpose
 
 This project was developed to practice PHP, MySQL, database connectivity, authentication, session management, CRUD operations, shopping cart functionality, and order management.
+
