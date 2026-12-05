@@ -40,10 +40,11 @@ MarketPro is a PHP and MySQL-based e-commerce website developed as a university 
 1. Install and start Apache and MySQL using XAMPP.
 2. Copy the MarketPro folder into the `htdocs` directory.
 3. Open phpMyAdmin and create a database named `marketpro_db`.
-4. Import `database/marketpro_db.sql`.
-5. Copy `config/database.example.php` and rename the copy to `database.php` inside the `config` folder.
-6. Update the database credentials if required.
-7. Open the project in your browser:
+4. Import `database/marketpro_db.sql`.5. Copy `config/database.example.php` and rename the copied file to `database.php` in the same `config` folder.
+5. Open `config/database.php` and update the database credentials if required.
+6. Open the project in your browser: `http://localhost/MarketPro/`
+7. Update the database credentials if required.
+8. Open the project in your browser:
 
    `http://localhost/MarketPro/`
 
