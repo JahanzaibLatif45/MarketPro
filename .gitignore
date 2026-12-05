@@ -1,0 +1,6 @@
+﻿config/database.php
+.env
+.DS_Store
+Thumbs.db
+test_db.php
+desktop.ini
